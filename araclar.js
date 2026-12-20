@@ -10,12 +10,12 @@ karsi||Fiziksel kozmoloji mutlak bir başlangıcı tek başına göstermez. Baş
 oncul|3|Mümkün bir şey neden ille de bir tercih ettirici gerektirsin? Bazı şeyler öylece var olabilir.|russell|Öylece var olmayı kabul etmek, açıklama aramanın bütününü keyfî kılar.|yeter-sebep
 oncul|4|Dizinin her üyesi bir öncekiyle açıklandıysa bütün için ayrı bir açıklama istemek gereksizdir.|bolusum-itirazi|Üyelerin açıklanması, neden hiç dizi olmamasının değil de böyle bir dizinin bulunduğunu açıklamaz.|imkan
 ornek||Yeter sebep ilkesi her şeyi açıklıyorsa Tanrı’nın âlemi yaratması da zorunlu olur ve mümkün diye bir şey kalmaz.|yeter-sebep|İlkenin zayıf biçimi yeterlidir: Özgür bir seçim, zorunlu kılınmadan da anlaşılır olabilir.|leibniz
-karsi||Zorunlu varlık kavramı, varlığı bir kavramın içinden çıkarmaya çalışır. Delil gizlice ontolojik delile dayanır.|kant|Delil kavramdan değil, bir şeyin var olduğu olgusundan başlar. Zorunluluğa bu olgudan ulaşılır.|ibn-sina`,
+karsi||Zorunlu varlık kavramı, varlığı bir kavramın içinden çıkarmaya çalışır. Argüman gizlice ontolojik argümana dayanır.|kant|Argüman kavramdan değil, bir şeyin var olduğu olgusundan başlar. Zorunluluğa bu olgudan ulaşılır.|ibn-sina`,
 'ontolojik-kanit':`
 oncul|3|Var olmak, bir şeyi büyüten bir özellik değildir. Kavrama hiçbir şey eklemez.|varlik-yuklem|İtiraz sıradan varlığa yöneliktir. Zorunlu olarak var olmak, bir şeyin nasıl var olduğunu belirten bir özelliktir.|modal-ontolojik
 oncul|2|Kavramın zihinde olması, onu bütünüyle kavradığımızı göstermez. Tanrı’nın mahiyetini bilmiyoruz.|aquinas|Kavramı tam kuşatmak gerekmez. “Ondan daha büyüğü düşünülemez” sözünü anlamak yeterlidir.|anselm
 ornek||Aynı yolla mükemmel bir adanın varlığı da ispatlanırdı.|kusursuz-ada|Bir adanın en büyüğü olmaz. Her zaman daha iyisi düşünülebilir. Yöntem yalnız daha büyüğü düşünülemeyene uygulanır.|anselm
-karsi||Azami büyük bir varlığın bulunmaması da mümkün görünür. Aynı mantıkla onun hiçbir dünyada var olmadığı çıkar.|modal-ontolojik|İki imkândan yalnız biri doğru olabilir. Delil en azından, teizmi reddedenin Tanrı’yı imkânsız sayması gerektiğini gösterir.|plantinga`,
+karsi||Azami büyük bir varlığın bulunmaması da mümkün görünür. Aynı mantıkla onun hiçbir dünyada var olmadığı çıkar.|modal-ontolojik|İki imkândan yalnız biri doğru olabilir. Argüman en azından, teizmi reddedenin Tanrı’yı imkânsız sayması gerektiğini gösterir.|plantinga`,
 'ince-ayar':`
 oncul|2|Olasılıktan söz etmek için sabitlerin alabileceği değerlerin dağılımını bilmek gerekir. Bunu bilmiyoruz.|ince-ayar|Kesin sayı gerekmez. Aralığın darlığı, iki hipotezden birini kayıran karşılaştırmalı bir yargıya yeter.|kumulatif
 oncul|3|Tanrı’nın yaşamı isteyeceğini nereden biliyoruz? Başka amaçları olabilirdi.|supheci-teizm|İyi bir Tanrı’nın bilinçli varlıklara değer vermesi, rastgele bir beklenti değildir.|swinburne
@@ -45,7 +45,7 @@ karsi||Tanrı’nın buyruğunun iyi olduğunu anlamak için önceden bir iyilik
 oncul|1|Yalınlık yalnız şeyleri saymakla ölçülmez. Teizm tek ve basit bir ilkeyle başlar. Natüralizm birçok temel olguyu açıklamasız bırakır.|swinburne|Teizm, natüralistin kabul ettiği doğaya ek olarak bir varlık daha kabul eder. Bu ek ancak açıklama gücü artıyorsa haklıdır.|oppy
 oncul|2|Bilinç, ince ayar ve ahlak teizm altında daha beklenirdir. Veriler eşit değildir.|bilinc-delili|Her biri için teizme, Tanrı’nın tam da bunu istediği varsayımı eklenir. Bu ekleme açıklama üstünlüğünü ortadan kaldırır.|dogal-baslangic
 ornek||Aynı ölçüyle, dış dünyayı reddeden tekbencilik daha da yalındır. Yine de onu seçmeyiz.|kaba-olgu|Tekbencilik yaşantılarımızın düzenini açıklamaz. Yalınlık, açıklama gücü eşit olduğunda ölçüttür.|oppy
-karsi||Delillerin toplamı göz önüne alındığında Tanrı’nın varlığı yokluğundan daha olasıdır.|kumulatif|Toplamın ağırlığı, tek tek verilerin hangi görüşü kayırdığına bağlıdır. Tartışma yeniden ikinci öncüle döner.|yalinlik`,
+karsi||Argümanların toplamı göz önüne alındığında Tanrı’nın varlığı yokluğundan daha olasıdır.|kumulatif|Toplamın ağırlığı, tek tek verilerin hangi görüşü kayırdığına bağlıdır. Tartışma yeniden ikinci öncüle döner.|yalinlik`,
 'kotu-tanri':`
 oncul|1|Kötü bir tanrı kavramı tutarlı değildir: Her şeyi bilen, iyiliğin yapılması gerektiğini de bilir ve ona yönelir.|mukemmel-varlik|Bir şeyin iyi olduğunu bilmek onu istemeyi gerektirmez. Kavram tutarsız olsa bile, gözlemin onu ayrıca elediği gerçeği değişmez.|law-f
 oncul|3|Simetri tam değildir: Dinî tecrübeler ve vahiy iddiaları çoğunlukla iyi bir Tanrı’dan söz eder.|tecrube-kaniti|Kötü bir tanrı, insanları aldatmak için tam da böyle tecrübeler verirdi.|kotu-tanri
@@ -82,7 +82,7 @@ pascal-bahsi|inanma-iradesi|Delil yetmediğinde inanmak için başka nedenler ol
 numinoz|mutlak-bagimlilik|Dinin özü bilgi mi, duygu mu?|Otto da Schleiermacher de dini, bilgi ve ahlaka indirgenemeyen bir yaşantıda bulur.|Schleiermacher kişinin kendi bağımlılığının bilincinden başlar. Otto’ya göre önce, bizi ürperten ve çeken bir gerçeklikle karşılaşılır.
 husun-kubuh|euthyphron|İyi, Tanrı buyurduğu için mi iyidir?|İki tartışma da değerin buyruktan önce mi sonra mı geldiğini sorar.|Platon’un diyaloğu tanrıların sevgisini ve dindarlığı konuşur. Kelâmcıların tartışması ise aklın vahiyden önce yükümlülük bilip bilmediğini de içerir. Bu, hukuki ve ahiretle ilgili bir sorudur.
 sifatlar-tartismasi|ilahi-basitlik|Tanrı’nın çok sayıda sıfatı onun birliğini bozar mı?|İkisi de Tanrı’da bileşiklik bulunmasından kaçınır.|Kelâmda mesele ezelî varlıkların çokluğudur. Basitlik öğretisinde ise varlık ile mahiyetin, kuvve ile fiilin ayrılmazlığı öne çıkar.
-hudus|kozmik-baslangic|Âlemin bir başlangıcı varsa bu neyi gösterir?|Her ikisi de geçmişin sonlu oluşundan bir sebebe geçişi tartışır.|Kelâm delili atom ve nitelik öğretisinden, yani metafizikten çıkar. Kozmoloji ölçülebilir bir geçmişi modeller ve sebep sorusunu kendi başına cevaplamaz.
+hudus|kozmik-baslangic|Âlemin bir başlangıcı varsa bu neyi gösterir?|Her ikisi de geçmişin sonlu oluşundan bir sebebe geçişi tartışır.|Kelâm argümanı atom ve nitelik öğretisinden, yani metafizikten çıkar. Kozmoloji ölçülebilir bir geçmişi modeller ve sebep sorusunu kendi başına cevaplamaz.
 vesilecilik|hume-mucize|Sebep ile sonuç arasında zorunlu bir bağ görüyor muyuz?|Gazâlî de Hume da gözlemin yalnız birlikte oluşu verdiğini söyler.|Gazâlî buradan Tanrı’nın kudretine ve mucizenin imkânına, Hume ise alışkanlığa ve mucize haberine karşı ihtiyata varır.
 aslah|en-iyi-dunya|Tanrı en iyisini yapmak zorunda mı?|İki görüş de ilahî seçimin iyilikle ölçüldüğünü savunur.|Mu‘tezile’nin tartışması insanın yararını konu edinir ve adaletle ilgilidir. Leibniz’in tezi ise bütün bir dünyanın toplam yetkinliğiyle ilgilidir.
 tesbih-tenzih|negatif-teoloji|Tanrı’dan benzetmeye düşmeden nasıl söz edilir?|Yaratılmışlara ait nitelikleri Tanrı’ya olduğu gibi yüklemekten kaçınırlar.|Negatif yol olumlu yüklemeyi bırakmaya yönelir. Kelâmcıların çoğu ise Tanrı’yı yaratılmışlardan ayırırken sıfatları da kabul eder. İbnü’l-Arabî benzetmeyi de zorunlu sayar.
@@ -94,7 +94,7 @@ mucize-delalet|lessing-hendek|Olağanüstü bir olay bir öğretinin doğruluğu
 berzah|olusum-gorusu|Ölüm ile diriliş arasında kişiye ne olur?|İki yaklaşım da kişinin aynı kalmasını sağlayan şeyi arar.|Ara dönem inancı çoğu yorumda ruhun sürmesini varsayar. Oluşum görüşü ayrı bir ruh kabul etmediği için, arada kişinin var olmadığı bir boşluğa izin verebilir.
 `;
 
-// Delil terazisi: madde|hipotez altında sorulan soru
+// Argüman terazisi: madde|hipotez altında sorulan soru
 window.TERAZI = `
 imkan|Açıklama isteyen, var olmayabilecek bir âlemin bulunması
 ince-ayar|Fizik sabitlerinin yaşama elverişli olması
@@ -148,7 +148,7 @@ window.GERILIM = [
 
 // İki yön: aynı masada duran argümanlar
 window.YON = {
-lehte:'hudus imkan zorunlu-temel azrail-paradoksu ontolojik-kanit modal-ontolojik godel-delili nizam-gaye ince-ayar bilinc-delili psikofiziksel-uyum fitrat-delilleri ahlak-kaniti nesnel-ahlak-kaniti tecrube-kaniti kumulatif'.split(' '),
+lehte:'hudus imkan zorunlu-temel azrail-paradoksu ontolojik-kanit modal-ontolojik godel-delili nizam-gaye ince-ayar bilinc-delili psikofiziksel-uyum fitrat-delilleri ahlak-kaniti nesnel-ahlak-kaniti tecrube-kaniti akil-argumani matematik-argumani mantik-argumani guzellik-argumani ortak-kabul kumulatif'.split(' '),
 aleyhte:'yalinlik dusuk-olasilik aciklama-basarisi mantiksal-kotuluk sterba-argumani kanitsal-kotuluk humecu-kotuluk hayvan-acisi kotu-tanri gizlilik drange-argumani inancsizlik-dagilimi zihin-beyin olcek kotu-tasarim ters-ontolojik sifat-tutarsizligi en-iyi-yok patlama-ateist estetik-deizm kanit-yoklugu'.split(' ')
 };
 

@@ -1,12 +1,12 @@
 // İlişkiler: kaynak>tür>hedef|gerekçe
 // sv savunur/geliştirir, ds destekler, it itiraz eder, yn cevap verir, tr altında yer alır, vr dayanır/varsayar, il ilişkilidir, el ele alır
 window.ILISKILER = `
-ibn-sina>sv>imkan|Delili varlığın zorunlu ve mümkün ayrımı üzerine kuran biçim ona aittir.
+ibn-sina>sv>imkan|Argümanı varlığın zorunlu ve mümkün ayrımı üzerine kuran biçim ona aittir.
 ibn-sina>sv>zorunlu-varlik|Kavramı metafiziğinin merkezine yerleştirir ve sıfatları ondan türetir.
 ibn-sina>sv>ucan-adam|Düşünce deneyini nefs tartışmalarında birden çok eserinde kullanır.
 ibn-sina>sv>beden-ruh-ikiciligi|Nefsin maddeden ayrı bir töz olduğunu ve bedenin yok oluşuyla yok olmayacağını savunur.
 ibn-sina>sv>yoksunluk|Özü itibarıyla kötülüğü varlığın değil yokluğun yanına yerleştirir.
-imkan>ds>zorunlu-varlik|Delilin sonucu, varlığını başkasından almayan bir varlıktır.
+imkan>ds>zorunlu-varlik|Argümanın sonucu, varlığını başkasından almayan bir varlıktır.
 imkan>vr>yeter-sebep|Mümkün olanın varlığının bir tercih ettiriciye muhtaç olduğu kabul edilmeden ilerlemez.
 imkan>vr>teselsul|Mümkünler zincirinin kendi kendini açıklayamayacağı gösterilmelidir.
 zorunlu-varlik>il>ilahi-basitlik|Bileşik olan parçalarına muhtaçtır. Zorunlu olan muhtaç olamayacağı için basit sayılır.
@@ -14,7 +14,7 @@ klasik-teizm>vr>ilahi-basitlik|Basitlik, Tanrı’yı varlıklardan bir varlık 
 klasik-teizm>vr>ezelilik|Değişmezlik, klasik yorumda zaman dışılıkla birlikte düşünülür.
 klasik-teizm>vr>zorunlu-varlik|Tanrı bağımlı olmayan ilk ilke olarak kavranır.
 aquinas>sv>klasik-teizm|Basitlik, değişmezlik ve ezelîliği sistemli biçimde temellendirir.
-aquinas>sv>bes-yol|Beş delili Summa Theologiae’nin başında özetler.
+aquinas>sv>bes-yol|Beş argümanı Summa Theologiae’nin başında özetler.
 aquinas>sv>analoji|Tek anlamlı ve çok anlamlı yüklemeye karşı orta yolu işler.
 aquinas>it>ontolojik-kanit|Tanrı’nın mahiyetini kavramadığımız için önermenin bize göre apaçık olmadığını söyler.
 bes-yol>vr>teselsul|İlk yollar, eşzamanlı nedenler dizisinin sonsuza gidemeyeceğine dayanır.
@@ -35,33 +35,33 @@ ibnul-arabi>sv>vahdet-i-vucud|Öğreti, onun metinlerine dayanılarak izleyicile
 ibnul-arabi>sv>tesbih-tenzih|İki kutbu birleştirmeyi doğru bilginin koşulu sayar.
 ibnul-arabi>il>cogulculuk|“İnançlarda yaratılan ilah” düşüncesi çoğulcu okumalara esin verir. Özdeşlik kurmak yanıltıcıdır.
 her-seye-kadirlik>il>mantiksal-kotuluk|Argümanın gücü kudretin sınırlarının nasıl tanımlandığına bağlıdır.
-swinburne>sv>kumulatif|Delilleri Bayesçi bir toplamda birleştirir.
+swinburne>sv>kumulatif|Argümanları Bayesçi bir toplamda birleştirir.
 swinburne>sv>saflik-ilkesi|İlkeyi dinî tecrübeyi değerlendirmek için formüle eder.
-swinburne>sv>tecrube-kaniti|Tecrübe delilini kümülatif savının son halkası yapar.
+swinburne>sv>tecrube-kaniti|Tecrübe argümanını kümülatif savının son halkası yapar.
 swinburne>sv>beden-ruh-ikiciligi|Kişisel özdeşliğin bedensel süreklilikten bağımsız olduğunu savunur.
 swinburne>sv>ince-ayar|Yaşama elverişli evreni teizmin öngöreceği bir veri olarak işler.
 
 anselm>sv>ontolojik-kanit|Proslogion’un ikinci bölümünde ortaya koyar.
-plantinga>sv>modal-ontolojik|Delili mümkün dünyalar semantiğiyle yeniden kurar.
-modal-ontolojik>tr>ontolojik-kanit|Aynı a priori delil ailesine aittir. Varlık yerine zorunlu varlığı kullanır.
+plantinga>sv>modal-ontolojik|Argümanı mümkün dünyalar semantiğiyle yeniden kurar.
+modal-ontolojik>tr>ontolojik-kanit|Aynı a priori argüman ailesine aittir. Varlık yerine zorunlu varlığı kullanır.
 modal-ontolojik>yn>varlik-yuklem|Varlığı değil, zorunlu varlığı yetkinlik sayarak itirazın hedefinden kaçınmaya çalışır.
 varlik-yuklem>it>ontolojik-kanit|Varlığın kavrama yetkinlik eklediği öncülünü hedef alır.
 kusursuz-ada>it>ontolojik-kanit|Aynı biçimle saçma sonuçların da ispatlanabileceğini göstermeye çalışır.
 kant>sv>varlik-yuklem|İtirazı Saf Aklın Eleştirisi’nde formüle eder.
-kant>it>imkan|Zorunlu varlığa geçişin gizlice ontolojik delile dayandığını ileri sürer.
-kant>it>nizam-gaye|Delilin en fazla bir âlem mimarına ulaştığını, yaratıcıya ulaşmadığını söyler.
+kant>it>imkan|Zorunlu varlığa geçişin gizlice ontolojik argümana dayandığını ileri sürer.
+kant>it>nizam-gaye|Argümanın en fazla bir âlem mimarına ulaştığını, yaratıcıya ulaşmadığını söyler.
 kant>sv>ahlak-kaniti|Tanrı’yı pratik aklın postulatı olarak temellendirir.
 kant>it>tabii-teoloji|Teorik aklın tecrübenin ötesine geçemeyeceğini savunur.
 kant>sv>ahlakin-ozerkligi|Ahlak yasasının kaynağını aklın kendisinde bulur.
 kant>it>teleolojik-askiya-alma|Ahlaka aykırı buyruğun Tanrı’dan geldiğinden emin olunamayacağını söyler.
-gazali>sv>hudus|el-İktisâd’da delili öncülleriyle kısa ve açık biçimde sunar.
-craig>sv>hudus|Kelâm delilini çağdaş felsefe ve kozmolojiyle destekler.
-hudus>vr>teselsul|Geçmişin gerçek sonsuz olamayacağı öncülü delilin omurgasıdır.
+gazali>sv>hudus|el-İktisâd’da argümanı öncülleriyle kısa ve açık biçimde sunar.
+craig>sv>hudus|Kelâm argümanını çağdaş felsefe ve kozmolojiyle destekler.
+hudus>vr>teselsul|Geçmişin gerçek sonsuz olamayacağı öncülü argümanın omurgasıdır.
 hudus>il>imkan|Biri başlangıca, diğeri varoluşsal bağımlılığa dayanır. Râzî gibi düşünürler ikisini birlikte değerlendirir.
 ibn-rusd>it>hudus|Töz ve nitelik ayrımına dayanan öncülleri ne kesin delile dayalı ne halkın anlayabileceği kadar açık bulur.
-ibn-rusd>sv>nizam-gaye|Düzen ve yaratılış delillerini Kur’an’ın yöntemi sayar.
-razi>sv>imkan|İbn Sînâcı delili kelâm içinde yeniden kurar ve tasnif eder.
-razi>sv>hudus|Başlangıç delilini olumsallık deliliyle yan yana işler.
+ibn-rusd>sv>nizam-gaye|Düzen ve yaratılış argümanlarını Kur’an’ın yöntemi sayar.
+razi>sv>imkan|İbn Sînâcı argümanı kelâm içinde yeniden kurar ve tasnif eder.
+razi>sv>hudus|Başlangıç argümanını olumsallık argümanıyla yan yana işler.
 leibniz>sv>yeter-sebep|İlkeyi aklın iki büyük ilkesinden biri olarak ortaya koyar.
 leibniz>sv>imkan|“Neden hiçbir şey yerine bir şey var?” sorusundan zorunlu varlığa geçer.
 leibniz>sv>en-iyi-dunya|Teodise’de Tanrı’nın seçimini yeter sebep ilkesiyle açıklar.
@@ -75,7 +75,7 @@ ince-ayar>yn>evrim-tasarim|Seçilimin işleyebilmesi için gereken fizik koşull
 ince-ayar>tr>nizam-gaye|Düzenden düzenleyiciye giden ailenin fizik temelli biçimidir.
 nizam-gaye>ds>kumulatif|Toplam değerlendirmenin bileşenlerinden biridir.
 ince-ayar>ds>kumulatif|Swinburne’ün toplam savında önemli bir veridir.
-tecrube-kaniti>ds>kumulatif|Diğer delillerin sağladığı başlangıç olasılığını yükseltir.
+tecrube-kaniti>ds>kumulatif|Diğer argümanların sağladığı başlangıç olasılığını yükseltir.
 bes-yol>tr>tabii-teoloji|Vahye dayanmadan akılla Tanrı’ya ulaşma çabasının klasik örneğidir.
 nizam-gaye>tr>tabii-teoloji|Paley’nin eserinin adı da Doğal Teoloji’dir.
 kumulatif>tr>tabii-teoloji|Doğal teolojiyi kesin ispattan olasılığa taşır.
@@ -88,7 +88,7 @@ rowe>sv>kanitsal-kotuluk|Yavru geyik örneğiyle delilci biçimi kurar.
 kanitsal-kotuluk>yn>ozgur-irade-savunmasi|Mantıksal tutarlılık kabul edilse bile olasılık sorununun sürdüğünü gösterir.
 humecu-kotuluk>tr>kanitsal-kotuluk|Gereksiz acı yerine hipotez karşılaştırması kullanan delilci bir biçimdir.
 humecu-kotuluk>ds>naturalizm|Veriyi, canlıların iyiliğine kayıtsızlığı öngören hipotezler daha iyi açıklar.
-kanitsal-kotuluk>ds>ateizm|Tanrı’nın yokluğunu muhtemel kılan bir delil sunar.
+kanitsal-kotuluk>ds>ateizm|Tanrı’nın yokluğunu muhtemel kılan bir argüman sunar.
 mantiksal-kotuluk>ds>ateizm|Başarılıysa geleneksel teizmin tutarsız olduğunu gösterir.
 plantinga>sv>ozgur-irade-savunmasi|Argümanı modal araçlarla geliştirir.
 ozgur-irade-savunmasi>yn>mantiksal-kotuluk|Tanrı ile kötülüğün birlikte mümkün olduğu bir durumu betimler.
@@ -146,7 +146,7 @@ iman-tasdik>il>iman-sicrayisi|Biri imanı doğrulama, diğeri varoluşsal tutku 
 otto>sv>numinoz|Kavramı Kutsal adlı eserinde ortaya atar.
 schleiermacher>sv>mutlak-bagimlilik|Dinin özünü bu dolaysız bilinçte bulur.
 numinoz>il>mutlak-bagimlilik|Otto, Schleiermacher’i geliştirir: Yaratılmışlık duygusu öznel bir yansımadır, asıl olan dıştaki numendir.
-mistik-tecrube>ds>tecrube-kaniti|Delilin en güçlü verileri mistik literatürden gelir.
+mistik-tecrube>ds>tecrube-kaniti|Argümanın en güçlü verileri mistik literatürden gelir.
 tecrube-kaniti>vr>saflik-ilkesi|Görünüşten gerçekliğe geçişi ilke sağlar.
 alston>sv>hristiyan-inanc-pratigi|Mistik algıyı duyu algısıyla koşut bir pratik olarak çözümler.
 hristiyan-inanc-pratigi>ds>tecrube-kaniti|Tecrübeye dayanan inançların başlangıçta gerekçeli sayılabileceğini gösterir.
@@ -188,7 +188,7 @@ nedensellik-tartismasi>il>mucize|Mucizenin imkânı nedensel bağın niteliğine
 spinoza-f>it>mucize|Doğa yasaları ilahî mahiyetten zorunlu çıktığı için aykırılık imkânsızdır.
 deizm>it>mucize|Yetkin bir yaratıcının eserine müdahale etmesini gereksiz görür.
 deizm>it>vahiy-onermesel|Aklın doğal dini bilmeye yettiğini savunur.
-nizam-gaye>il>deizm|Tasarım delili tek başına vahiy gönderen bir Tanrı’yı gerektirmez.
+nizam-gaye>il>deizm|Tasarım argümanı tek başına vahiy gönderen bir Tanrı’yı gerektirmez.
 farabi>sv>farabi-nubuvvet|Peygamberliği akıl ve hayal gücü psikolojisiyle açıklar.
 gazali>it>farabi-nubuvvet|Peygamberliğin aklın ötesinde bir idrak düzeyi olduğunu savunur.
 farabi-nubuvvet>il>sembolik-dil|İkisi de dinî ifadeyi daha derin bir hakikatin sembolik sunumu sayar.
@@ -208,7 +208,7 @@ plantinga>sv>naturalizme-karsi|Argümanı 1990’lardan itibaren geliştirir.
 bilissel-din>ds>yansitma|İnsan zihninin fail yansıtma eğilimine deneysel bir çerçeve sağlar.
 kokensel-yanilgi>it>bilissel-din|Kökeni açıklamanın yanlışlığı ispatlamadığını hatırlatır. İtiraz teorinin kendisine değil şüpheci kullanımınadır.
 ikbal>sv>diyalog-butunlesme|İslam düşüncesini modern fizik ve felsefeyle birlikte okur.
-ikbal>it>nizam-gaye|Delilin yalnız dıştan işleyen bir düzenleyici verdiğini söyler.
+ikbal>it>nizam-gaye|Argümanın yalnız dıştan işleyen bir düzenleyici verdiğini söyler.
 ikbal>il>surec-teizmi|Âlemi oluş hâlinde gören, Whitehead ve Bergson’la konuşan bir metafizik kurar.
 
 platon>sv>euthyphron|Soruyu Sokrates’in ağzından dile getirir.
@@ -269,12 +269,12 @@ kokensel-yanilgi>it>yansitma|Psikolojik kökenin nesnenin yokluğunu ispatlamad�
 nietzsche>sv>tanrinin-olumu|Şen Bilim’de deli adam anlatısıyla dile getirir.
 tanrinin-olumu>il>ahlak-kaniti|Tanrı’nın ahlaki düzenin güvencesi olarak düşünülmesinin çöküşünü teşhis eder.
 
-s-tanri-kanit>el>ontolojik-kanit|Kavramdan hareket eden delil türü.
-s-tanri-kanit>el>imkan|Varlığın bağımlılığından hareket eden delil türü.
-s-tanri-kanit>el>hudus|Âlemin başlangıcından hareket eden delil türü.
-s-tanri-kanit>el>nizam-gaye|Düzenden hareket eden delil türü.
-s-tanri-kanit>el>kumulatif|Delillerin birlikte değerlendirilmesi.
-s-tanri-kanit>el>varlik-yuklem|Ontolojik delile klasik itiraz.
+s-tanri-kanit>el>ontolojik-kanit|Kavramdan hareket eden argüman türü.
+s-tanri-kanit>el>imkan|Varlığın bağımlılığından hareket eden argüman türü.
+s-tanri-kanit>el>hudus|Âlemin başlangıcından hareket eden argüman türü.
+s-tanri-kanit>el>nizam-gaye|Düzenden hareket eden argüman türü.
+s-tanri-kanit>el>kumulatif|Argümanların birlikte değerlendirilmesi.
+s-tanri-kanit>el>varlik-yuklem|Ontolojik argümana klasik itiraz.
 s-kotuluk>el>mantiksal-kotuluk|Çelişki iddiası.
 s-kotuluk>el>kanitsal-kotuluk|Olasılık iddiası.
 s-kotuluk>el>ozgur-irade-savunmasi|Tutarlılık savunusu.
@@ -427,7 +427,7 @@ karmasiklik-tezi>yn>galileo|Olayı siyasal, kişisel ve bilimsel etkenleriyle bi
 galileo>il>te-vil|Galileo da metin ile ispatlanmış bilgi çatışır göründüğünde yorumu gözden geçirmeyi önerir.
 yontemsel-naturalizm>il>naturalizm|Biri araştırma kuralı, diğeri varlık iddiasıdır. Birincisi ikincisini gerektirmez.
 yontemsel-naturalizm>it>akilli-tasarim|Doğaüstü bir nedene başvuran açıklamayı bilimin dışında bırakır.
-akilli-tasarim>tr>nizam-gaye|Tasarım delilinin biyokimyaya uygulanan modern biçimidir.
+akilli-tasarim>tr>nizam-gaye|Tasarım argümanının biyokimyaya uygulanan modern biçimidir.
 evrim-tasarim>it>akilli-tasarim|Karmaşık yapıların ara işlevler üzerinden evrilebileceğini gösterir.
 bosluklarin-tanrisi>it>akilli-tasarim|Henüz açıklanmamış olanı tasarıma bağlamanın riskini vurgular.
 teistik-evrim>it>akilli-tasarim|Tanrı’nın etkinliğini evrimin açıklayamadığı yerlerde aramayı reddeder.
@@ -526,7 +526,7 @@ cudworth>il>abdulcebbar-f|Aynı sezgiyi savunan ayrı geleneklerdir: Ahlaki nite
 nielsen-f>sv>ahlakin-ozerkligi|Ethics Without God’da savunur.
 nielsen-f>it>dil-oyunu|Dinî dili eleştiriden bağışık kıldığını ileri sürer.
 s-evrim>el>teistik-evrim|Olumlu cevap.
-s-evrim>el>evrim-tasarim|Evrimin hangi delili zayıflattığı.
+s-evrim>el>evrim-tasarim|Evrimin hangi argümanı zayıflattığı.
 s-evrim>el>akilli-tasarim|Evrimi sınırlayan cevap.
 s-evrim>el>evrim-curutme|İnancın kökenine dayanan olumsuz cevap.
 s-din-bilim>el>karmasiklik-tezi|Tek modele direnen tarihsel cevap.
@@ -612,7 +612,7 @@ oppy>sv>dogal-baslangic|İlk durum tartışmasını iki görüş için ortak bir
 oppy>sv>basarili-arguman|Arguing about Gods’ın ilk bölümünü bu soruya ayırır.
 oppy>sv>dostca-ateizm|Makul teistlerin ve makul ateistlerin bulunduğunu açıkça kabul eder.
 oppy>sv>supheci-teizm-itirazi|İtirazı Michael Almeida ile birlikte formüle eder.
-oppy>it>kumulatif|Delillerin tek tek de birlikte de teizmi üstün kılmadığını savunur.
+oppy>it>kumulatif|Argümanların tek tek de birlikte de teizmi üstün kılmadığını savunur.
 oppy>il>swinburne|İkisi de yalınlığı ölçüt alır, zıt sonuçlara varır.
 yalinlik>ds>naturalizm|İki görüşü bütün olarak karşılaştırıp natüralizmi yeğler.
 yalinlik>ds>ateizm|Natüralizm doğruysa Tanrı’nın yokluğu sonucu çıkar.
@@ -624,7 +624,7 @@ dogal-baslangic>it>hudus|Başlangıç bulunsa bile bunun doğaüstü bir nedeni 
 dogal-baslangic>yn>bosluk-problemi|Geçişin yapılamadığını, ilk nedenin doğal kalabileceğini savunur.
 law-f>sv>kotu-tanri|2010 tarihli makalesinde geliştirir.
 kotu-tanri>it>ruh-yapma|Her teodisenin kötü tanrı için tersine çevrilebileceğini gösterir.
-kotu-tanri>it>kumulatif|Delillerin yaratıcının iyiliğini desteklemediğini ileri sürer.
+kotu-tanri>it>kumulatif|Argümanların yaratıcının iyiliğini desteklemediğini ileri sürer.
 supheci-teizm>it>kotu-tanri|Tanrı’nın gerekçelerini kestiremiyorsak iki hipotezi dünyaya bakarak eleyemeyiz.
 sterba-f>sv>sterba-argumani|Is a Good God Logically Possible? kitabında savunur.
 sterba-argumani>tr>mantiksal-kotuluk|Aynı bağdaşmazlık iddiasını ahlaki ilkelerle yeniden kurar.
@@ -684,14 +684,14 @@ ateist-kotuluk>it>naturalizm|Doğanın ötesine başvuramayan görüşün iyimse
 kurgucu-din>il>tanrisiz-din|İkisi de Tanrı inancı olmadan dinî yaşama yer açar.
 kurgucu-din>il>dil-oyunu|Dinî dilin işlevini olgusal doğruluğundan ayırır.
 sobel-f>it>godel-delili|Aksiyomlardan her doğrunun zorunlu olduğu sonucunu çıkarır.
-godel-delili>tr>ontolojik-kanit|Delilin yüksek mertebeli modal mantıkla kurulmuş biçimidir.
+godel-delili>tr>ontolojik-kanit|Argümanın yüksek mertebeli modal mantıkla kurulmuş biçimidir.
 s-ateizm-argumani>el>yalinlik|İki dünya görüşünü karşılaştıran yol.
 s-ateizm-argumani>el>kanitsal-kotuluk|Olasılığa dayanan yol.
 s-ateizm-argumani>el>sifat-tutarsizligi|Kavramsal çelişkiye dayanan yol.
 s-ateizm-argumani>el>gizlilik|Beklenenin yokluğuna dayanan yol.
 s-ateizm-argumani>el>zihin-beyin|Zihin hakkında bildiklerimize dayanan yol.
 s-iki-gorus>el>yalinlik|Yalınlık ve açıklama gücü ölçütü.
-s-iki-gorus>el>kumulatif|Teizmin toplam delil savunusu.
+s-iki-gorus>el>kumulatif|Teizmin kümülatif savunusu.
 s-iki-gorus>el>dusuk-olasilik|Başlangıç olasılıklarının karşılaştırılması.
 s-iki-gorus>el>insansiz-amac|İki görüşün dışında üçüncü bir seçenek.
 basarili-arguman>il>akran-ayriligi|Makul insanların ayrışmasını argümanların değeriyle ilişkilendirir.
@@ -716,9 +716,9 @@ soyut-nesneler>il>her-seye-kadirlik|Zorunlu doğruların Tanrı’nın iradesine
 soyut-nesneler>il>naturalizm|Doğanın ötesinde soyut varlıklar kabul edilirse natüralizmin sınırı da tartışılır.
 pruss-f>sv>azrail-paradoksu|Infinity, Causation, and Paradox’ta nedensel sonluculuğa delil olarak işler.
 pruss-f>sv>zorunlu-temel|Joshua Rasmussen ile birlikte geliştirir.
-azrail-paradoksu>ds>hudus|Sonsuz nedensel geçmişi dışlayarak başlangıç deliline yeni bir gerekçe sağlar.
+azrail-paradoksu>ds>hudus|Sonsuz nedensel geçmişi dışlayarak başlangıç argümanına yeni bir gerekçe sağlar.
 azrail-paradoksu>il>teselsul|Sonsuz geri gidişin imkânsızlığını çağdaş bir paradoksla savunur.
-zorunlu-temel>tr>imkan|Olumsallık delilinin daha zayıf ilkelerle kurulmuş biçimidir.
+zorunlu-temel>tr>imkan|Olumsallık argümanının daha zayıf ilkelerle kurulmuş biçimidir.
 bosluk-problemi>it>zorunlu-temel|Zorunlu bir varlığın Tanrı olduğunun ayrıca gösterilmesini ister.
 bosluk-problemi>it>hudus|İlk nedenin kişisel ve iyi oluşunun ayrı bir argüman gerektirdiğini söyler.
 kaba-olgu>it>yeter-sebep|Her şeyin bir açıklaması olduğu ilkesine karşı durur.
@@ -745,18 +745,18 @@ martin-f>sv>negatif-ateizm|Teist argümanları eleştirerek temellendirir.
 yalinlik>ds>pozitif-ateizm|Natüralizm yeğlenmeliyse Tanrı’nın yokluğu iddiası da gerekçe kazanır.
 negatif-ateizm>il>agnostisizm|Agnostik de inanmıyor olabilir, ama yargısını askıya aldığını söyler.
 deizm>il>klasik-teizm|Yaratıcı konusunda birleşir, müdahale ve vahiy konusunda ayrılır.
-taslaman-f>sv>fitrat-delilleri|Beş delili aynı adlı kitabında geliştirir.
-taslaman-f>sv>ince-ayar|Yasaların ve sabitlerin hassas ayarını ayrı bir delil olarak işler.
+taslaman-f>sv>fitrat-delilleri|Beş argümanı aynı adlı kitabında geliştirir.
+taslaman-f>sv>ince-ayar|Yasaların ve sabitlerin hassas ayarını ayrı bir argüman olarak işler.
 taslaman-f>sv>teistik-evrim|Evrim teorisinin Allah inancını reddetmeyi gerektirmediğini savunur.
-fitrat-delilleri>ds>kumulatif|İnsan doğasından gelen delilleri toplam savunuya ekler.
-bilinc-delili>il>fitrat-delilleri|Bilinç, beş delilden biri olarak da ele alınır.
+fitrat-delilleri>ds>kumulatif|İnsan doğasından gelen argümanları toplam savunuya ekler.
+bilinc-delili>il>fitrat-delilleri|Bilinç, beş argümandan biri olarak da ele alınır.
 evrim-curutme>it>fitrat-delilleri|Doğuştan eğilimlerin doğruluğa değil hayatta kalmaya göre biçimlendiğini ileri sürer.
 muhtaroglu-f>sv>vesilecilik|Görüşü Eş‘arî gelenekten hareketle bugünkü tartışmaya taşır.
 muhtaroglu-f>it>es-nedensellik|Tanrı ile yaratılmış nedenlerin birlikte etkimesini tutarsız bulur.
 muhtaroglu-f>il>ilahi-basitlik|Plantinga ile Eş‘arîlerin basitlik hakkındaki görüşlerini karşılaştırır.
 dorman-f>it>deizm|Deizmin vahye ihtiyaç bulunmadığı iddiasını eleştirir.
 dorman-f>it>yeni-ateizm|Ateist düşünürlerin Yeni Ateizme yönelttiği eleştirileri bir araya getirir.
-aydin-f>il>tabii-teoloji|Tanrı delillerini iki geleneğin tartışmaları içinde değerlendirir.
+aydin-f>il>tabii-teoloji|Tanrı’nın varlığına dair argümanları iki geleneğin tartışmaları içinde değerlendirir.
 recber-f>sv>tabii-teoloji|Tanrı hakkında bilginin mümkün olduğunu temellendirmeye çalışır.
 recber-f>il>klasik-teizm|Tanrı’nın sıfatlarını analitik yöntemle inceler.
 yaran-f>il>hikmet-teodisesi|Batı ve İslam düşüncesindeki teodiseleri birlikte ele alır.
@@ -766,12 +766,35 @@ koc-f>il>kisisel-ozdeslik|Ölümden sonra aynı kişi olmanın koşullarını ta
 batak-f>it>naturalizm|Natüralizmi bir çıkmaz olarak niteler.
 batak-f>il>reformcu-epistemoloji|Plantinga’nın epistemolojisini Türkçede inceler.
 topaloglu-f>il>ateizm|Ateizmin türlerini ve dayanaklarını sınıflandırır.
-yasa-f>il>ontolojik-kanit|Delilin a priori oluşunu sorgular.
+yasa-f>il>ontolojik-kanit|Argümanın a priori oluşunu sorgular.
+akil-argumani>il>naturalizme-karsi|İkisi de natüralizmin kendi akla duyduğu güveni sarstığını söyler. Biri evrime, öteki nedenlerle gerekçelerin ayrımına dayanır.
+akil-argumani>it>naturalizm|Natüralizmin akıl yürütmeyi açıklayamadığını ileri sürer.
+akil-argumani>il>fitrat-delilleri|Akıl, fıtrat argümanlarının beş çıkış noktasından biridir.
+zihin-beyin>it>akil-argumani|Aklın beyne bağlı oluşunu, fiziksel bir sürecin akıl yürütebildiğine delil sayar.
+taslaman-f>sv>akil-argumani|Sare Levin Atalay ile birlikte yazdığı makalede teizm lehine savunur.
+craig>sv>matematik-argumani|Wigner’in gözleminden hareketle argümanı kuran filozoftur.
+matematik-argumani>il>ince-ayar|Biri yasalardaki sayıların değerine, öteki yasaların matematiksel yapısına bakar.
+matematik-argumani>il>soyut-nesneler|Matematiksel nesnelerin var olup olmadığı tartışması argümanın arka planını oluşturur.
+aciklama-basarisi>it>matematik-argumani|Açıklanamamış görünen bir uyumun da ileride doğal olarak açıklanabileceğini düşündürür.
+mantik-argumani>ds>zorunlu-varlik|Zorunlu olarak var olan bir zihin sonucuna varır.
+mantik-argumani>il>soyut-nesneler|Önermeleri Tanrı’nın düşünceleri sayan görüşe dayanır.
+mantik-argumani>il>ontolojik-kanit|İkisi de deneye değil, zorunlu doğrulara dayanarak ilerler.
+bosluk-problemi>it>mantik-argumani|Zorunlu bir zihnin iyi ve kudretli olduğunun ayrıca gösterilmesini ister.
+swinburne>sv>guzellik-argumani|Evrenin güzelliğini toplam savunusunun bir parçası yapar.
+guzellik-argumani>tr>nizam-gaye|Tasarım argümanının düzene değil güzelliğe dayanan biçimidir.
+guzellik-argumani>ds>kumulatif|Güzelliği teizm lehine ek bir veri olarak sunar.
+estetik-deizm>it>guzellik-argumani|Güzellik için yaratan bir tanrının iyi bir Tanrı olması gerekmediğini söyler.
+hume-tasarim>it>guzellik-argumani|Tasarım argümanına yöneltilen itirazlar güzellikten hareket eden biçime de uygulanır.
+zagzebski-f>sv>ortak-kabul|Argümanı kişinin kendine duyduğu epistemik güvenden hareketle kurar.
+ortak-kabul>vr>epistemik-otorite|Başkalarının inancına, kendi yetilerimize güvendiğimiz gibi güvenebileceğimizi varsayar.
+inancsizlik-dagilimi>it>ortak-kabul|İnancın kültürlere göre eşitsiz dağıldığına dikkat çeker.
+evrim-curutme>it>ortak-kabul|İnancın yaygınlığını, doğruluğuna başvurmadan evrimsel nedenlerle açıklar.
+ortak-kabul>il>akran-ayriligi|İkisi de başkalarının inancının bizim için ne kadar delil olduğunu sorar.
 `;
 
 // Rotalar: slug|ad|soru|adımlar (id: not ;; ile ayrılır)
 window.ROTALAR = `
-kanitlar|Delillerin serüveni|Tanrı delilleri kesin ispattan olasılığa nasıl dönüştü?|zorunlu-varlik: Tartışmanın çekirdek kavramıyla başlayın.;;imkan: Zamana değil bağımlılığa dayanan delili öncül öncül okuyun.;;hudus: Aynı sonuca âlemin başlangıcından gidin. Farkı not edin.;;ontolojik-kanit: Tecrübeye hiç başvurmayan yolu deneyin.;;varlik-yuklem: Kant’ın hangi öncülü hedef aldığını bulun.;;hume-tasarim: Tasarım delilinin sınırlarını görün.;;kumulatif: Zayıf deliller birleşince ne değişir, sorun.
+kanitlar|Argümanların serüveni|Teizmin argümanları kesin ispattan olasılığa nasıl dönüştü?|zorunlu-varlik: Tartışmanın çekirdek kavramıyla başlayın.;;imkan: Zamana değil bağımlılığa dayanan argümanı öncül öncül okuyun.;;hudus: Aynı sonuca âlemin başlangıcından gidin. Farkı not edin.;;ontolojik-kanit: Tecrübeye hiç başvurmayan yolu deneyin.;;varlik-yuklem: Kant’ın hangi öncülü hedef aldığını bulun.;;hume-tasarim: Tasarım argümanının sınırlarını görün.;;kumulatif: Zayıf argümanlar birleşince ne değişir, sorun.
 kotuluk|Kötülük karşısında|Bir çelişkiden ahlaki bir protestoya uzanan tartışma nasıl ilerledi?|mantiksal-kotuluk: İddianın ne kadar güçlü olduğuna dikkat edin.;;ozgur-irade-savunmasi: Savunma ile teodiseyi ayırın.;;kanitsal-kotuluk: Çelişkiden olasılığa geçişi izleyin.;;supheci-teizm: Görememek ne zaman yokluğa delildir?;;ruh-yapma: Olumlu bir gerekçe önerisini tartın.;;hikmet-teodisesi: Kelâmdaki hikmet yaklaşımıyla karşılaştırın.;;anti-teodise: Açıklama arayışının ahlaki sınırını düşünün.
 gazali-ibn-rusd|Gazâlî ile İbn Rüşd|Akıl, nedensellik ve vahiy üzerine iki büyük tutum nerede ayrılır?|gazali: Eleştirinin hedefini ve amacını belirleyin.;;vesilecilik: Ateş ile pamuk örneğini çözümleyin.;;nedensellik-tartismasi: Tartışmanın düğüm noktasını görün.;;ibn-rusd: Cevabın genel çerçevesine bakın.;;te-vil: Vahiy ile kesin delil çatışırsa ne yapılır?;;cismani-dirilis: Ayrışmanın somut bir örneğiyle bitirin.
 inanma-hakki|İnanma hakkı|Yeterli delil olmadan inanmak savunulabilir mi?|kanitcilik: En katı ilkeden başlayın.;;pascal-bahsi: Delil yerine kazancı koyan akıl yürütmeyi inceleyin.;;cok-tanri-itirazi: Bahsin zayıf noktasını görün.;;inanma-iradesi: James’in üç koşulunu ayırın.;;iman-sicrayisi: Delil düzeninden çıkışı düşünün.;;reformcu-epistemoloji: Delilsiz ama güvenceli inanç fikrini tartın.;;buyuk-balkabagi: Bu kapıdan her inanç geçebilir mi?
@@ -785,7 +808,7 @@ buyruk-iyilik|Buyruk ve iyilik|İyi ile Tanrı arasındaki bağ nasıl kurulabil
 kusku|Şüphenin ustaları|Dini açıklayan teoriler onu çürütmüş olur mu?|yansitma: Feuerbach’ın temel hamlesini kavrayın.;;halkin-afyonu: Marx’ın neyi değiştirdiğini bulun.;;yanilsama: Yanılsama ile yanlışı ayırın.;;hinc: Aynı şüphenin ahlaka uygulanışını görün.;;toplumsal-koken: Kutsalın topluma bağlanmasını inceleyin.;;kusku-yorumu: Bu okumaları birlikte düşünün.;;kokensel-yanilgi: Son olarak en güçlü itirazı tartın.
 ateist-argumanlar|Tanrı’nın yokluğunu savunmak|Ateizm yalnız inançsızlık mı, yoksa savunulabilir bir tez mi?|ateizm: Önce tanımı netleştirin.;;yerel-kuresel: Hangi Tanrı tasavvurunun hedeflendiğini belirleyin.;;kanitsal-kotuluk: En etkili argümanı öncül öncül inceleyin.;;gizlilik: Beklenen bir şeyin yokluğu ne zaman delildir?;;zihin-beyin: Zihin hakkında bildiklerimiz Tanrı kavramına ne yapar?;;kotu-tanri: İyiliği varsayıp varsaymadığımızı sınayın.;;yalinlik: Son olarak iki dünya görüşünü bütün olarak karşılaştırın.
 oppy|Oppy’nin yolu|Tek bir çürütme olmadan ateizm nasıl savunulur?|basarili-arguman: Oppy’nin neden iki tarafta da başarılı argüman görmediğini kavrayın.;;naturalizm: Karşılaştırılacak görüşü tanıyın.;;dogal-baslangic: Aynı çerçevenin iki görüşe nasıl uygulandığını izleyin.;;yalinlik: Argümanın bütününü okuyun.;;ilahi-basitlik: Klasik teistin en güçlü cevabını tartın.;;bilinc-delili: Teizmin daha iyi açıkladığı bir veri var mı?;;dostca-ateizm: Ayrılık içinde makul kalmanın anlamını düşünün.
-cagdas-teist|Çağdaş teist argümanlar|Son yıllarda teizm lehine neler söylendi?|azrail-paradoksu: Sonsuzluk paradoksunun nasıl kullanıldığını görün.;;zorunlu-temel: Daha zayıf öncüllerden zorunlu varlığa geçişi izleyin.;;bosluk-problemi: Buradan Tanrı’ya nasıl geçilir?;;bilinc-delili: Bilincin neden veri sayıldığını anlayın.;;psikofiziksel-uyum: En yeni argümanlardan birini sınayın.;;normallestirme: Olasılık dilinin sınırlarını düşünün.;;inancsiz-iman: Kesinlik olmadan imanın mümkün olup olmadığını sorun.
+cagdas-teist|Teizmin çağdaş argümanları|Son yıllarda teizm lehine neler söylendi?|azrail-paradoksu: Sonsuzluk paradoksunun nasıl kullanıldığını görün.;;zorunlu-temel: Daha zayıf öncüllerden zorunlu varlığa geçişi izleyin.;;bosluk-problemi: Buradan Tanrı’ya nasıl geçilir?;;bilinc-delili: Bilincin neden veri sayıldığını anlayın.;;psikofiziksel-uyum: En yeni argümanlardan birini sınayın.;;normallestirme: Olasılık dilinin sınırlarını düşünün.;;inancsiz-iman: Kesinlik olmadan imanın mümkün olup olmadığını sorun.
 `;
 
 // Kaynaklar: id|yazar|eser|yıl|yayın bilgisi
@@ -1069,6 +1092,21 @@ davies|Davies, Brian|An Introduction to the Philosophy of Religion|2004|3. bask�
 buckareff|Buckareff, Andrei A. ve Nagasawa, Yujin (ed.)|Alternative Concepts of God: Essays on the Metaphysics of the Divine|2016|Oxford University Press
 mulgan|Mulgan, Tim|Purpose in the Universe: The Moral and Metaphysical Case for Ananthropocentric Purposivism|2015|Oxford University Press
 craig-2016|Craig, William Lane|God Over All: Divine Aseity and the Challenge of Platonism|2016|Oxford University Press
+lewis-miracles|Lewis, C. S.|Miracles|1947|Geoffrey Bles, gözden geçirilmiş basım 1960
+reppert-2003|Reppert, Victor|C. S. Lewis’s Dangerous Idea: In Defense of the Argument from Reason|2003|InterVarsity Press
+moore-2022|Moore, Dwayne|The Argument from Reason and the Dual Process Reply|2022|Philosophia Christi 24(2)
+carrier-2004|Carrier, Richard|Critical Review of Victor Reppert’s Defense of the Argument from Reason|2004|infidels.org
+wigner-1960|Wigner, Eugene|The Unreasonable Effectiveness of Mathematics in the Natural Sciences|1960|Communications on Pure and Applied Mathematics 13
+craig-mat|Craig, William Lane|God and the “Unreasonable Effectiveness of Mathematics”|—|reasonablefaith.org
+franklin-2025|Franklin, James|Is the “Unreasonable Effectiveness of Mathematics” a Miracle That Points to God?|2025|Philosophical Problems in Science 78: 13–25, doi.org/10.59203/zfn.78.721
+anderson-welty|Anderson, James N. ve Welty, Greg|The Lord of Noncontradiction: An Argument for God from Logic|2011|Philosophia Christi 13(2): 321–338
+malpass-2021|Malpass, Alex|Problems for the Argument from Logic: A Response to The Lord of Non-Contradiction|2021|Sophia 60: 239–253, doi.org/10.1007/s11841-020-00777-6
+wynn-1999|Wynn, Mark|God and Goodness: A Natural Theological Perspective|1999|Routledge
+ribeiro-2013|Ribeiro, Brian|The Theistic Argument from Beauty: A Philonian Critique|2013|European Journal for Philosophy of Religion 5(3): 149–158
+aikin-jones|Aikin, Scott F. ve Jones, Nicholaos|An Atheistic Argument from Ugliness|2015|European Journal for Philosophy of Religion 7(1)
+kelly-2011|Kelly, Thomas|Consensus Gentium: Reflections on the “Common Consent” Argument for the Existence of God|2011|Clark & VanArragon (ed.), Evidence and Religious Belief içinde, Oxford University Press
+zagzebski-2011|Zagzebski, Linda|Epistemic Self-Trust and the Consensus Gentium Argument|2011|Clark & VanArragon (ed.), Evidence and Religious Belief içinde, Oxford University Press
+braddock-2023|Braddock, Matthew|Resuscitating the Common Consent Argument for Theism|2023|International Journal for Philosophy of Religion 93: 189–210, doi.org/10.1007/s11153-022-09856-9
 `;
 
 // Yazar, başlık ve yılı 20 Aralık 2026’da çevrimiçi bir bibliyografya ya da katalogla karşılaştırılmış kaynaklar
@@ -1084,9 +1122,9 @@ clifford feuerbach marx diller lepoidevin daly jantzen jantzen-2004 anderson coa
 window.METIN = `
 cogulculuk|t|SEP, Religious Diversity ve Religious Experience|https://plato.stanford.edu/entries/religious-pluralism/|Kantçı çerçeve ve dönüşüm ölçütü metinle uyuşuyor.
 beden-ruh-ikiciligi|k|SEP, Afterlife|https://plato.stanford.edu/entries/afterlife/|Bedensiz sürmenin tutarlılığı ve kimliklendirme sorunu geçiyor. Etkileşim güçlüğü bu maddede ele alınmıyor.
-nizam-gaye|k|SEP, Ibn Rushd ve Religion and Science|https://plato.stanford.edu/entries/ibn-rushd/|İbn Rüşd’ün Kur’an’ın yöntemine uygun tasarım delillerini savunduğu doğrulandı. İhtirâ delilinin adı maddede geçmiyor.
+nizam-gaye|k|SEP, Ibn Rushd ve Religion and Science|https://plato.stanford.edu/entries/ibn-rushd/|İbn Rüşd’ün Kur’an’ın yöntemine uygun tasarım argümanlarını savunduğu doğrulandı. İhtirâ argümanının adı maddede geçmiyor.
 ilahi-buyruk|t|SEP, Theological Voluntarism|https://plato.stanford.edu/entries/voluntarism-theological/|Adams’ın özdeşliği yükümlülük değil yanlışlık üzerinden kurduğu görüldü. Metin düzeltildi.
-imkan|k|SEP, Ibn Sina’s Metaphysics|https://plato.stanford.edu/entries/ibn-sina-metaphysics/|Mümkünler bütününün dış sebep gerektirdiği adımı doğrulandı. Delilin ezelî âlemde de işlediği maddede yalnız dolaylı olarak geçiyor.
+imkan|k|SEP, Ibn Sina’s Metaphysics|https://plato.stanford.edu/entries/ibn-sina-metaphysics/|Mümkünler bütününün dış sebep gerektirdiği adımı doğrulandı. Argümanın ezelî âlemde de işlediği maddede yalnız dolaylı olarak geçiyor.
 gazali|k|SEP, al-Ghazali|https://plato.stanford.edu/entries/al-ghazali/|Üç mesele doğrulandı, tekfirin kapsamı netleştirildi. Şüphe deneyimi bu maddede anlatılmıyor.
 cismani-dirilis|k|SEP, al-Ghazali ve Afterlife|https://plato.stanford.edu/entries/al-ghazali/|Gazâlî’nin dirilişi mümkün saydığı ve maddeci modeller doğrulandı. Farklı bedenle diriliş tartışması maddede geçmiyor. Tehâfüt’ün 20. meselesinden bakılmalı.
 kanitcilik|t|SEP, The Ethics of Belief|https://plato.stanford.edu/entries/ethics-belief/|İlke ve gemi sahibi örneği uyuşuyor.
@@ -1094,7 +1132,7 @@ vesilecilik|t|SEP, al-Ghazali ve Occasionalism|https://plato.stanford.edu/entrie
 kisisel-ozdeslik|k|SEP, Afterlife|https://plato.stanford.edu/entries/afterlife/|İki kopya itirazı doğrulandı. Hick’in örneğine yazılmış yer adı doğrulanamadığı için çıkarıldı. Locke kısmı karşılaştırılmadı.
 dislayicilik|k|SEP, Religious Diversity|https://plato.stanford.edu/entries/religious-pluralism/|Hakikat ve kurtuluş ayrımı doğrulandı. Plantinga’nın keyfîlik ve kibir suçlamalarına cevabı için makalenin kendisine bakılmalı.
 celisen-iddialar|t|Hume, Enquiry X ve SEP, Religious Diversity|https://davidhume.org/texts/e/10|Hume’un ifadesi 24. paragrafla karşılaştırılıp kesinleştirildi.
-ibn-sina|k|SEP, Ibn Sina’s Metaphysics|https://plato.stanford.edu/entries/ibn-sina-metaphysics/|Varlıktan hareket eden delil ve yoksunluk olarak kötülük doğrulandı. Cismani diriliş görüşü okunan bölümde geçmiyor.
+ibn-sina|k|SEP, Ibn Sina’s Metaphysics|https://plato.stanford.edu/entries/ibn-sina-metaphysics/|Varlıktan hareket eden argüman ve yoksunluk olarak kötülük doğrulandı. Cismani diriliş görüşü okunan bölümde geçmiyor.
 ibn-rusd|k|SEP, Ibn Rushd|https://plato.stanford.edu/entries/ibn-rushd/|“Hakikat hakikate aykırı düşmez” ilkesi ve te’vil yetkisi doğrulandı. Felsefenin dinen gerekli oluşu maddede açıkça söylenmiyor. Faslü’l-makāl’in başına bakılmalı.
 mantiksal-kotuluk|k|SEP, The Problem of Evil|https://plato.stanford.edu/entries/evil/|Mackie’nin bağdaşmazlık savı doğrulandı. Eklediği ilkeler maddede anılmıyor.
 ozgur-irade-savunmasi|k|SEP, The Problem of Evil|https://plato.stanford.edu/entries/evil/|Savunma ve teodise ayrımı doğrulandı. “Dünyalar arası bozulmuşluk” maddede işlenmiyor.
@@ -1109,13 +1147,13 @@ yontemsel-naturalizm|t|SEP, Religion and Science|https://plato.stanford.edu/entr
 uyumcu-islam-bilim|t|SEP, Religion and Science|https://plato.stanford.edu/entries/religion-science/|Guessoum’un konumu ve İbn Rüşd’e başvurusu uyuşuyor.
 elestirel-gercekcilik|t|SEP, Religion and Science|https://plato.stanford.edu/entries/religion-science/|Barbour ve Peacocke’a atfı uyuşuyor.
 teistik-evrim|k|SEP, Religion and Science|https://plato.stanford.edu/entries/religion-science/|Tanım uyuşuyor. Teilhard ve hayvan acısı kısmı karşılaştırılmadı.
-evrim-tasarim|k|SEP, Religion and Science|https://plato.stanford.edu/entries/religion-science/|Teistlerin evrimi kabulü doğrulandı. Paley delilinin zayıfladığı yargısı maddede açıkça geçmiyor.
+evrim-tasarim|k|SEP, Religion and Science|https://plato.stanford.edu/entries/religion-science/|Teistlerin evrimi kabulü doğrulandı. Paley argümanının zayıfladığı yargısı maddede açıkça geçmiyor.
 abdulcebbar-f|t|TDV, Kādî Abdülcebbâr|https://islamansiklopedisi.org.tr/kadi-abdulcebbar|Ölüm yılı, hüsün-kubuh ve elem görüşü uyuşuyor. İlk dönem Eş‘arîliği eklendi.
 ivaz|t|TDV, Kādî Abdülcebbâr|https://islamansiklopedisi.org.tr/kadi-abdulcebbar|İbret koşuluna dair kesin ifade maddeyle uyuşmadığı için yumuşatıldı.
 onbilgi-ozgurluk|t|SEP, Foreknowledge and Free Will|https://plato.stanford.edu/entries/free-will-foreknowledge/|Geçmişin zorunluluğu ve nedenselliğin yetmediği uyuşuyor.
 orta-bilgi|t|SEP, Foreknowledge and Free Will|https://plato.stanford.edu/entries/free-will-foreknowledge/|Molinizmin tek başına teolojik fatalizmi önlemediği itirazı eklendi.
 kumulatif|k|Religious Studies (1997), Swinburne üzerine makalenin özeti|https://www.cambridge.org/core/journals/religious-studies/article/what-swinburne-should-have-concluded/732FDA94106CAF87A40F6424BDE67685|Swinburne’ün olasılık hesabı kullandığı doğrulandı. Mitchell’in konumu ve Flew’un kova benzetmesi doğrulanamadı.
-kant|k|SEP, Kant’s Philosophy of Religion|https://plato.stanford.edu/entries/kant-religion/|Üç delile tutumu doğrulandı, fiziko-teolojik delildeki kısmi kabul eklendi. Ödevlerin ilahî buyruk sayılması okunan bölümde geçmiyor.
+kant|k|SEP, Kant’s Philosophy of Religion|https://plato.stanford.edu/entries/kant-religion/|Üç argümana tutumu doğrulandı, fiziko-teolojik argümandaki kısmi kabul eklendi. Ödevlerin ilahî buyruk sayılması okunan bölümde geçmiyor.
 ahlak-kaniti|t|SEP, Kant’s Philosophy of Religion|https://plato.stanford.edu/entries/kant-religion/|En yüksek iyi ve postulat çizgisi uyuşuyor.
 kanitsal-kotuluk|t|SEP, The Problem of Evil|https://plato.stanford.edu/entries/evil/|Geyik örneği ve tümevarımlı geçiş uyuşuyor.
 ruh-yapma|k|SEP, The Problem of Evil|https://plato.stanford.edu/entries/evil/|Olgunlaşma savı doğrulandı, iki itiraz eklendi. Irenaeus bağlantısı ve ahiretteki tamamlanma maddede geçmiyor.
@@ -1134,11 +1172,11 @@ Korkunç kötülükler|dehşetli kötülükler|horrendous evils|dehsetli-kotuluk
 Ruh yapma teodisesi|şahsiyet oluşturma, ahlaki ve ruhsal gelişim teodisesi, İrenaeusçu teodise|soul-making theodicy|ruh-yapma|https://tezara.org/theses/205313
 İlahî gizlilik argümanı|ilahî gizlilik problemi, Tanrı’nın gizliliği|divine hiddenness argument|gizlilik|https://dergipark.org.tr/en/download/article-file/2779841
 Dirençsiz inançsızlık|direnmeyen inançsızlık|nonresistant nonbelief|gizlilik|https://doaj.org/article/7e67d9f5781b499ead84e5029bdfff78
-Ontolojik delil|ontolojik argüman, ontolojik kanıt|ontological argument|ontolojik-kanit|https://dergipark.org.tr/tr/download/article-file/2066836
-Kelâm kozmolojik delili|hudûs delili, hudûs kanıtı|kalām cosmological argument|hudus|https://islamansiklopedisi.org.tr/hudus
-Olumsallık delili|imkân delili, imkân kanıtı|argument from contingency|imkan|https://dergipark.org.tr/tr/download/article-file/448984
-Teleolojik delil|tasarım delili, nizam ve gaye delili|teleological argument, design argument|nizam-gaye|https://dergipark.org.tr/tr/download/article-file/1841883
-Dinî tecrübe delili|dinî deneyim kanıtı|argument from religious experience|tecrube-kaniti|https://dergipark.org.tr/en/download/article-file/597384
+Ontolojik argüman|ontolojik delil, ontolojik kanıt|ontological argument|ontolojik-kanit|https://dergipark.org.tr/tr/download/article-file/2066836
+Kelâm kozmolojik argümanı|kelâm kozmolojik delili, hudûs delili, hudûs kanıtı|kalām cosmological argument|hudus|https://islamansiklopedisi.org.tr/hudus
+Olumsallık argümanı|olumsallık delili, imkân delili, imkân kanıtı|argument from contingency|imkan|https://dergipark.org.tr/tr/download/article-file/448984
+Teleolojik argüman|teleolojik delil, tasarım delili, nizam ve gaye delili|teleological argument, design argument|nizam-gaye|https://dergipark.org.tr/tr/download/article-file/1841883
+Dinî tecrübe argümanı|dinî tecrübe delili, dinî deneyim kanıtı|argument from religious experience|tecrube-kaniti|https://dergipark.org.tr/en/download/article-file/597384
 Safdillik ilkesi|saflık ilkesi|principle of credulity|saflik-ilkesi|https://dergipark.org.tr/en/download/article-file/10206
 Delilcilik|kanıtsalcılık, kanıtçılık, evidansiyalizm|evidentialism|kanitcilik|
 Reformcu epistemoloji|Reform epistemolojisi|Reformed epistemology|reformcu-epistemoloji|https://dergipark.org.tr/tr/pub/felsefedunyasi/article/1372505
