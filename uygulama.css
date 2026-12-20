@@ -1,0 +1,16 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1233);--ink:light-dark(#141a3a,#eef1ff);--mut:light-dark(#525a80,#aab3dc);--line:light-dark(#d3d9ee,#2c3670);--blue:light-dark(#2340b8,#9db2ff);--field:light-dark(#2340b8,#18267a);--soft:light-dark(#eaf6f6,#131c4c);--turq:#5fd6d0;--red:light-dark(#c92f26,#ff8d80);
+--r-sv:light-dark(#2340b8,#9db2ff);--r-ds:light-dark(#0b7d78,#5fd6d0);--r-it:light-dark(#c92f26,#ff8d80);--r-yn:light-dark(#8a5200,#f3be62);--r-no:light-dark(#68708f,#97a1cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Alegreya Sans",Calibri,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(25px,3vw,34px)}h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:68ch}a{color:var(--blue);text-underline-offset:3px}
+.band{padding:clamp(28px,4vw,56px) max(16px,calc((100vw - 1200px)/2))}.soft{background:var(--soft)}
+.mut{color:var(--mut)}.lead{font-size:20px;line-height:1.45}
+button,select,input{font:inherit;color:inherit;font-size:17px;min-height:44px}
+input,select{width:100%;background:var(--bg);border:1px solid var(--mut);border-radius:6px;padding:8px 12px}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 16px;border:1px solid var(--blue);border-radius:6px;background:none;color:var(--blue);font-weight:700;cursor:pointer;text-decoration:none}
+button:hover,.btn:hover,.main{background:var(--blue);color:var(--bg)}
+:focus-visible{outline:3px solid var(--turq);outline-offset:2px}h1:focus{outline:0}
+label{display:block;font-weight:700;font-size:15px}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

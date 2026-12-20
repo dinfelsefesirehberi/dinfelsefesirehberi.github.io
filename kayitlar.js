@@ -12,7 +12,7 @@ a|ahlak|Din ve ahlak|Din ve ahlak|Ahlak Tanrı’ya mı dayanır? İyi, Tanrı b
 c|cesitlilik|Dinî çeşitlilik|Çeşitlilik|Birbiriyle bağdaşmayan dinî iddialar karşısında hakikat ve kurtuluş nasıl anlaşılmalı?|Religious Diversity|religious-pluralism
 o|olum|Ölüm ve ölümsüzlük|Ölümsüzlük|Ölümden sonra yaşam tutarlı bir düşünce midir? Yaşayan, aynı kişi olabilir mi?|Afterlife|afterlife
 y|ateist-argumanlar|Tanrı’nın var olmadığına dair argümanlar|Ateist argümanlar|Yalınlık, kötülük, gizlilik, zihnin beyne bağımlılığı ve sıfatların tutarlılığı: ateizm lehine deliller ve cevapları.|Atheism and Agnosticism|atheism-agnosticism
-x|ateizm|Ateizm ve din eleştirisi|Din eleştirisi|İnançsızlığın biçimleri, gerekçeleri ve dinin kökenine dair şüpheci açıklamalar.|Atheism and Agnosticism|atheism-agnosticism
+x|ateizm|Ateizm|Ateizm|İnançsızlığın biçimleri, gerekçeleri ve dinin kökenine dair şüpheci açıklamalar.|Atheism and Agnosticism|atheism-agnosticism
 `;
 
 // Kayıtlar: id|tür|alan|başlık|özgün ad ya da yıllar|özet|açıklama|kaynaklar|öncüller (;; ile ayrılır)
