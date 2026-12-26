@@ -12,6 +12,10 @@ const YP=Object.fromEntries(L(YAPI).map(([k,t])=>[k,t.split('//')])),SD=Object.f
 L(BICIM).forEach(([k,f,e,o,a])=>(BC[k]??=[]).push({f,e,o:o.split('//'),a}));
 KAY.forEach(r=>{if(!r.on.length&&YP[r.id])r.on=YP[r.id]});
 L(TURKCE).forEach(t=>t[7].split(',').forEach(m=>KAY.find(r=>r.id==m)?.src.push(t[0])));
+// Filozofların hayatı ve eserleri
+const DNM=L(window.DONEM||'').map(([ad,l])=>({ad,l:l.split(',')})),HY=Object.fromEntries(L(window.HAYAT||'').map(([id,h,e,kad,url])=>[id,{h:h.split('//'),e:e.split(';;').map(x=>x.split('~')),kad,url}]));
+const eserAd=([a,y])=>`<i>${esc(a)}</i>${y?` (${esc(y)})`:''}`;
+const hyHtml=id=>{const x=HY[id];return x?`<h2>Hayatı</h2>${x.h.map(p=>`<p style="margin-top:10px">${esc(p)}</p>`).join('')}${x.url?`<p class="mut" style="margin-top:10px">Daha fazlası: <a href="${esc(x.url)}">${esc(x.kad)}</a></p>`:''}<h2>Başlıca eserleri</h2>${x.e.map(e=>`<div class="src">${eserAd(e)}<br>${esc(e[2])}</div>`).join('')}`:''};
 const YB={A:'Argümanın yapısı',I:'İtirazın yapısı',P:'Problemin yapısı',G:'Görüşün argümanı',K:'Kavram bir argümanda'};
 const prem=(o,c='')=>`<ol class="prem ${c}">${o.map(p=>`<li>${esc(p)}</li>`).join('')}</ol>`;
 const simTab=s=>`<table class="sim"><tbody>${s.map(([k,f,a])=>`<tr><th scope="row">${esc(k)}</th><td class="fm" translate="no">${esc(f)}</td><td>${esc(a)}</td></tr>`).join('')}</tbody></table>`;
@@ -35,7 +39,7 @@ const uzP=p=>esc(p).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(?:\s*\[[a-z0
 const uzHtml=id=>`<div class="uz"><ul class="ic">${UZ[id].map(([b],i)=>`<li><button data-b="${i}">${esc(b)}</button></li>`).join('')}</ul>${UZ[id].map(([b,p],i)=>`<h2 id="b${i}" tabindex="-1">${esc(b)}</h2>${p.map(x=>`<p>${uzP(x)}</p>`).join('')}`).join('')}</div>`;
 const kelime=id=>UZUN[id].replace(ATR,'').split(/\s+/).length;
 const TER=L(TERIMLER).map(([ad,dg,en,id,url])=>({ad,dg,en,id,url}));
-KAY.forEach(r=>r.f=fold([r.ad,r.org,...TER.filter(t=>t.id==r.id).map(t=>t.ad+' '+t.dg+' '+t.en)].join(' ')));KAY.forEach(r=>r.g=r.f+' '+fold(r.oz+' '+r.ac+' '+r.on.join(' ')+' '+(BC[r.id]||[]).map(b=>b.f+' '+b.e).join(' ')+' '+(UZUN[r.id]||'').replace(ATR,'')));
+KAY.forEach(r=>r.f=fold([r.ad,r.org,...TER.filter(t=>t.id==r.id).map(t=>t.ad+' '+t.dg+' '+t.en)].join(' ')));KAY.forEach(r=>r.g=r.f+' '+fold(r.oz+' '+r.ac+' '+r.on.join(' ')+' '+(BC[r.id]||[]).map(b=>b.f+' '+b.e).join(' ')+' '+(UZUN[r.id]||'').replace(ATR,'')+' '+(HY[r.id]?HY[r.id].h.join(' ')+' '+HY[r.id].e.map(e=>e[0]).join(' '):'')));
 const MT=Object.fromEntries(L(METIN).map(m=>[m[0],m]));
 const DN=new Set([...DENET.trim().split(/\s+/),...TR.filter(t=>t.yil!='—').map(t=>t.id)]);
 const cmp=(a,b)=>a.ad.localeCompare(b.ad,'tr'),lk=r=>`<a href="#m-${r.id}">${esc(r.ad)}</a>`;
@@ -43,7 +47,7 @@ const main=$('#main'),HOME=main.innerHTML;
 // Görünümler arasında ve yeniden yüklemede korunan durum
 const S=Object.assign({q:'',t:'',a:'',mz:'ince-ayar',w:{'ince-ayar':1,'tecrube-kaniti':1,'kanitsal-kotuluk':-1,gizlilik:-1},pr:50,sq:'',sd:'',tq:''},(()=>{try{return JSON.parse(sessionStorage.getItem('oturum'))}catch{}})()||{});
 addEventListener('pagehide',()=>{try{sessionStorage.setItem('oturum',JSON.stringify(S))}catch{}});
-const TEK=['iki-yon','turkce','kaynaklar','terimler','kopruler','cizelge','konular','kunye'],SAYFA=window.SAYFA||'';
+const TEK=['filozoflar','iki-yon','turkce','kaynaklar','terimler','kopruler','cizelge','konular','kunye'],SAYFA=window.SAYFA||'';
 const yol=k=>k=='ana'?'./':/^m-/.test(k)&&R[k.slice(2)]?k.slice(2)+'.html':/^konu-/.test(k)&&ALAN.some(a=>'konu-'+a.slug==k)||TEK.includes(k)?k+'.html':(SAYFA?'./#':'#')+k;
 const bagla=()=>document.querySelectorAll('a[href^="#"]:not(.at)').forEach(a=>{const e=a.getAttribute('href'),y=yol(e.slice(1));if(y!=e)a.setAttribute('href',y)});
 const opts=(v,all)=>(all?`<option value="">${all}</option>`:'')+ALAN.map(a=>`<optgroup label="${esc(a.ad)}">${KAY.filter(r=>r.a==a.k).sort(cmp).map(r=>`<option value="${r.id}"${r.id==v?' selected':''}>${esc(r.ad)}</option>`).join('')}</optgroup>`).join('');
@@ -60,7 +64,7 @@ let ringObs;
 function ana(){
   const sor=KAY.filter(r=>r.t=='Q'),d=new Date(),gun=sor[Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5))%sor.length];
   main.innerHTML=HOME+`<section class="band"><div id="mz"></div></section>
-<section class="band"><div class="feat"><div><h3><a href="#ag">Bağ ağı</a></h3><p>Bir maddeyi ortaya koyun, onu kimin savunduğunu ve kimin itiraz ettiğini diyagramda görün.</p></div><div><h3><a href="#terazi">Argüman terazisi</a></h3><p>Her argümana kendi ağırlığınızı verin, toplamın yargınızı nereye taşıdığını görün.</p></div><div><h3><a href="#kopruler">Köprüler</a></h3><p>Farklı gelenekler ve düşünürler aynı soruda nerede buluşur, nerede ayrılır?</p></div><div><h3><a href="#cizelge">Eşzamanlı çizelge</a></h3><p>Hangi düşünür kiminle aynı çağda yaşadı? Yüzyılları yan yana okuyun.</p></div></div></section><section class="band soft"><h2>Çekirdek maddeler</h2><p style="margin-top:10px">Temel tartışmaları tarihçesi, itirazları, bugünkü durumu ve metin içi kaynaklarıyla anlatan ayrıntılı maddeler.</p>${cekirdek()}</section>
+<section class="band"><div class="feat"><div><h3><a href="#filozoflar">Filozoflar</a></h3><p>Platon’dan Plantinga ve Swinburne’e: hayatları, eserleri ve tartışmalardaki yerleri.</p></div><div><h3><a href="#ag">Bağ ağı</a></h3><p>Bir maddeyi ortaya koyun, onu kimin savunduğunu ve kimin itiraz ettiğini diyagramda görün.</p></div><div><h3><a href="#terazi">Argüman terazisi</a></h3><p>Her argümana kendi ağırlığınızı verin, toplamın yargınızı nereye taşıdığını görün.</p></div><div><h3><a href="#kopruler">Köprüler</a></h3><p>Farklı gelenekler ve düşünürler aynı soruda nerede buluşur, nerede ayrılır?</p></div><div><h3><a href="#cizelge">Eşzamanlı çizelge</a></h3><p>Hangi düşünür kiminle aynı çağda yaşadı? Yüzyılları yan yana okuyun.</p></div></div></section><section class="band soft"><h2>Çekirdek maddeler</h2><p style="margin-top:10px">Temel tartışmaları tarihçesi, itirazları, bugünkü durumu ve metin içi kaynaklarıyla anlatan ayrıntılı maddeler.</p>${cekirdek()}</section>
 <section class="band"><h2>Aynı masada iki yön</h2>${ikiHtml(6)}<p style="margin-top:22px"><a class="btn" href="#iki-yon">Bütün argümanlar</a></p></section>
 <section class="band soft"><p class="mut">Günün açık sorusu</p><p class="soz"><a href="#m-${gun.id}">${esc(gun.ad)}</a></p><p style="margin-top:12px">${esc(gun.oz)}</p></section>
 <section class="band"><h2>Türkçe literatür</h2><p style="margin-top:10px">Caner Taslaman, Nazif Muhtaroğlu, Mehmet Sait Reçber, Cafer Sadık Yaran ve başka felsefecilerin çalışmaları ile Öncül Analitik Felsefe Dergisi’ndeki metinler: ${TR.length} eser, tanıtımları ve bağlantılarıyla.</p><p style="margin-top:16px"><a class="btn" href="#turkce">Türkçe kaynaklara git</a></p></section>
@@ -100,6 +104,15 @@ function ring(){
 }
 const alanGrid=()=>`<div class="grid">${ALAN.map(a=>`<article class="it"><h3><a href="#konu-${a.slug}">${esc(a.ad)}</a></h3><p>${esc(a.acik)}</p><p><small>${KAY.filter(r=>r.a==a.k).length} madde</small></p></article>`).join('')}</div>`;
 function konular(){main.innerHTML=`<section class="band">${head('Konular','Her madde bir konuya yerleşir. Bağları ise konular arasında dolaşır.')}${alanGrid()}</section>`}
+const filKart=r=>`<article class="it"><div class="ty">${esc(r.org)}</div><h3>${lk(r)}</h3><p>${esc(r.oz)}</p>${HY[r.id]?`<p><small>${HY[r.id].e.slice(0,2).map(eserAd).join(', ')}</small></p>`:''}</article>`;
+function filozoflar(){
+  main.innerHTML=`<section class="band">${head('Filozoflar','Din felsefesine yön veren düşünürler: kısa hayat hikâyeleri, başlıca eserleri ve tartışmalardaki yerleri.')}<p style="margin-top:14px">${DNM.reduce((s,d)=>s+d.l.length,0)} düşünürün her birinin sayfasında hayatı ve başlıca eserleri anlatılır. Kimin kiminle aynı çağda yaşadığını <a href="#cizelge">eşzamanlı çizelgede</a> görebilirsiniz.</p><div class="fil"><label>Ara<input id="fq" type="search" value="${esc(S.fq||'')}" placeholder="Ad, eser ya da görüş"></label><label>Dönem ve gelenek<select id="fd"><option value="">Hepsi</option>${DNM.map((d,i)=>`<option value="${i}">${esc(d.ad)}</option>`).join('')}</select></label></div><p id="fc" class="mut" role="status"></p><div id="fl"></div></section>`;
+  const q=$('#fq'),d=$('#fd');d.value=S.fd||'';
+  const go=()=>{S.fq=q.value;S.fd=d.value;const w=fold(S.fq).split(/\s+/).filter(Boolean);let n=0;
+    const o=DNM.map((x,i)=>{if(S.fd!==''&&S.fd!=i)return'';const l=x.l.map(k=>R[k]).filter(r=>r&&w.every(t=>r.g.includes(t)));n+=l.length;return l.length?`<h2 style="margin-top:36px">${esc(x.ad)}</h2><div class="grid">${l.map(filKart).join('')}</div>`:''}).join('');
+    $('#fc').textContent=n+' düşünür';$('#fl').innerHTML=o||'<p>Eşleşen düşünür yok. Daha kısa bir kelime deneyin ya da süzgeçleri kaldırın.</p>'};
+  q.oninput=d.onchange=go;go();
+}
 function konu(s){
   const a=ALAN.find(x=>x.slug==s);if(!a)return yok();const l=KAY.filter(r=>r.a==a.k);
   main.innerHTML=`<section class="band">${head(esc(a.ad),esc(a.acik))}<p style="margin-top:14px">Daha derin okuma: <a href="https://plato.stanford.edu/entries/${a.url}/">Stanford Encyclopedia of Philosophy, “${esc(a.sep)}”</a> (İngilizce)</p></section>`+
@@ -122,7 +135,7 @@ function madde(id){
   grup=(b,l,o,ilk)=>{if(!l.length)return'';const x=l.map(e=>rel(e,o));return`<h2${ilk?' style="margin-top:0"':''}>${b}</h2>${x.slice(0,6).join('')}${x.length>6?`<details class="onc"><summary>${x.length-6} bağ daha</summary>${x.slice(6).join('')}</details>`:''}`};
   main.innerHTML=`<section class="band rec"><div><div class="ty"><b>${TUR[r.t][0]}</b>${r.t=='F'?'':` · <a href="#konu-${al.slug}">${esc(al.ad)}</a>`}${u?' · <span class="uzn">Çekirdek madde</span>':''}</div>
 <h1 tabindex="-1" style="margin-top:8px">${esc(r.ad)}</h1>${r.t=='Q'?'':`<p class="mut">${esc(r.org)}</p>`}${u?`<p class="imza">Hazırlayan: <b>Musa Yanık</b> · Son güncelleme: ${TARIH}${GOZDEN[id]?` · Okuyup onaylayan: <b>${esc(GOZDEN[id])}</b>`:''}</p>`:''}<p class="lead" style="margin-top:16px">${esc(r.oz)}</p>
-${SD[id]?`<div class="sade"><h2>Basitçe</h2><p>${esc(SD[id])}</p></div>`:''}<p style="margin-top:18px">${esc(r.ac)}</p>${r.on.length?`<h2>${YB[r.t]||'Argümanın yapısı'}</h2>${prem(r.on)}`:''}
+${SD[id]?`<div class="sade"><h2>Basitçe</h2><p>${esc(SD[id])}</p></div>`:''}<p style="margin-top:18px">${esc(r.ac)}</p>${hyHtml(id)}${r.on.length?`<h2>${YB[r.t]||'Argümanın yapısı'}</h2>${prem(r.on)}`:''}
 <div class="row">${TARTISMA[id]?`<a class="btn main" href="#tartisma-${id}">Bu argümanı tartış</a>`:''}<a class="btn" href="#ag-${id}">Bağlarını gör</a><a class="btn" href="#atif-${id}">Bu maddeyi kaynak göster</a></div>
 ${u?kat('u','Ayrıntılı madde',`${u.map(x=>x[0]).slice(0,3).join(', ')} ve devamı. Yaklaşık ${Math.round(kelime(id)/160)} dakikalık okuma.`,uzHtml(id)):''}
 ${kat('b','Farklı filozoflarda',(BC[id]||[]).map(b=>esc(b.f)).join(', '),bic.replace(/<h2>.*?<\/h2>/,''))}${kat('s','Sembollerle','Her satırın Türkçe okunuşuyla birlikte.',sim.replace(/<h2>.*?<\/h2>/,''))}
@@ -267,8 +280,9 @@ function kunye(){
 <div><h2 style="margin-top:0">Bağların dili</h2>${[['sv','Düşünür, görüşü ya da argümanı ortaya atar veya geliştirir.'],['ds','Karşısındakini güçlendirir.'],['it','Karşısındakinin bir öncülüne, sonucuna ya da kabulüne dokunur.'],['yn','Ortaya konan güçlüğe bir çıkış yolu önerir.'],['vr','Karşısındaki olmadan ayakta duramaz.'],['tr','Karşısındakinin özel bir biçimidir.'],['il','Akrabadır, taraf tutmaz.'],['el','Açık sorunun uğradığı maddedir.']].map(([k,t])=>`<div class="rel k-${k}"><span class="tag">${REL[k][0]}</span><p>${t}</p></div>`).join('')}</div></section>`;
 }
 function yok(){main.innerHTML=`<section class="band">${head('Bu madde bulunamadı','Bağlantı eski ya da eksik olabilir.')}<p style="margin-top:16px"><a class="btn" href="#maddeler">Bütün maddeler</a></p></section>`}
-const V={ana,atif,'iki-yon':ikiyon,tartisma,terazi,ayna,kopruler,cizelge,konular,maddeler,ag,okumalar,terimler,kaynaklar,kunye,turkce};
-const GRUP=[['maddeler',[['maddeler','Bütün maddeler'],['konular','Konular'],['terimler','Terimler']]],
+const V={ana,filozoflar,atif,'iki-yon':ikiyon,tartisma,terazi,ayna,kopruler,cizelge,konular,maddeler,ag,okumalar,terimler,kaynaklar,kunye,turkce};
+const GRUP=[['filozoflar',[['filozoflar','Bütün filozoflar']]],
+['maddeler',[['maddeler','Bütün maddeler'],['konular','Konular'],['terimler','Terimler']]],
 ['ag',[['ag','Bağ ağı'],['cizelge','Eşzamanlı çizelge']]],
 ['iki-yon',[['iki-yon','Lehte ve aleyhte'],['kopruler','Köprüler']]],
 ['tartisma',[['tartisma','Tartışma'],['terazi','Argüman terazisi'],['ayna','Tutarlılık aynası']]],
@@ -277,12 +291,13 @@ const GRUP=[['maddeler',[['maddeler','Bütün maddeler'],['konular','Konular'],[
 function git(first){
   const k=location.hash.slice(1);if(k){const y=yol(k);if(y!='#'+k)return location.replace(y)}const h=k||SAYFA||'ana',m=h.match(/^(konu|m|ag|okuma|tartisma|atif|ayna)-(.+)$/),v=m?m[1]:h;ringObs?.disconnect();netObs?.disconnect();main.onclick=null;
   m?({konu,m:madde,ag,okuma,tartisma,atif,ayna})[v](m[2]):(V[h]||yok)();
-  const g=GRUP.find(x=>x[1].some(y=>y[0]==v))||((v=='m'||v=='konu')&&GRUP[0])||(v=='okuma'&&GRUP.find(x=>x[0]=='kaynaklar')),cur={m:'',konu:'konular',okuma:'okumalar'}[v]??v;
+  const g=GRUP.find(x=>x[1].some(y=>y[0]==v))||(v=='m'&&R[m[2]]?.t=='F'&&GRUP[0])||((v=='m'||v=='konu')&&GRUP[1])||(v=='okuma'&&GRUP.find(x=>x[0]=='kaynaklar')),cur={m:'',konu:'konular',okuma:'okumalar'}[v]??v;
   $$('header nav a').forEach(a=>g&&a.dataset.k==g[0]?a.setAttribute('aria-current',a.dataset.k==v?'page':'true'):a.removeAttribute('aria-current'));
-  const alt=$('#alt');alt.hidden=!g;alt.innerHTML=g?g[1].map(([k,a])=>`<a href="#${k}"${k==cur?' aria-current="page"':''}>${a}</a>`).join(''):'';
+  const alt=$('#alt');alt.hidden=!g||g[1].length<2;alt.innerHTML=g?g[1].map(([k,a])=>`<a href="#${k}"${k==cur?' aria-current="page"':''}>${a}</a>`).join(''):'';
   if(first!==true){scrollTo(0,0);$('h1',main)?.focus({preventScroll:true})}
 }
-$$('header nav a').forEach(a=>a.dataset.k=a.hash.slice(1));addEventListener('hashchange',git);git(true);bagla();new MutationObserver(bagla).observe(document.body,{childList:true,subtree:true});
+if(!$('header nav a[href*="filozoflar"]'))$('header nav a')?.insertAdjacentHTML('afterend','<a href="'+(SAYFA?'filozoflar.html':'#filozoflar')+'">Filozoflar</a>');
+$$('header nav a').forEach(a=>a.dataset.k=a.hash.slice(1)||a.pathname.replace(/^.*\//,'').replace('.html',''));addEventListener('hashchange',git);git(true);bagla();new MutationObserver(bagla).observe(document.body,{childList:true,subtree:true});
 const kok=document.documentElement,koyuMu=()=>kok.dataset.theme?kok.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches,
 temaYaz=()=>{const k=koyuMu();$('#tema').innerHTML=(k?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>Açık':'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11.1 11.1z"/></svg>Koyu');$('#tema').setAttribute('aria-label',k?'Açık temaya geç':'Koyu temaya geç')};
 $('#tema').onclick=()=>{const t=koyuMu()?'light':'dark';kok.dataset.theme=t;try{localStorage.setItem('tema',t)}catch{}temaYaz()};

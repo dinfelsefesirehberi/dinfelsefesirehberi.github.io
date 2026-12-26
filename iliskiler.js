@@ -790,6 +790,48 @@ ortak-kabul>vr>epistemik-otorite|Başkalarının inancına, kendi yetilerimize g
 inancsizlik-dagilimi>it>ortak-kabul|İnancın kültürlere göre eşitsiz dağıldığına dikkat çeker.
 evrim-curutme>it>ortak-kabul|İnancın yaygınlığını, doğruluğuna başvurmadan evrimsel nedenlerle açıklar.
 ortak-kabul>il>akran-ayriligi|İkisi de başkalarının inancının bizim için ne kadar delil olduğunu sorar.
+aristoteles-f>ds>bes-yol|Hareketten ilk hareket ettiriciye giden akıl yürütmesi birinci yolun kaynağıdır.
+aristoteles-f>ds>teselsul|Birbirini hareket ettirenler dizisinin sonsuza gidemeyeceğini savunur.
+aristoteles-f>il>akil-birligi|Ruh Üzerine’deki etkin akıl pasajı tartışmanın çıkış noktasıdır.
+kindi-f>sv>hudus|Sonsuz bir niceliğin gerçekte bulunamayacağından âlemin başlangıcına ulaşır.
+kindi-f>ds>negatif-teoloji|Gerçek Bir’in hiçbir kategoriye girmediğini söyler.
+suhreverdi-f>il>mistik-tecrube|Dolaysız manevi görmeyi felsefi bilginin kaynakları arasına koyar.
+suhreverdi-f>ds>beden-ruh-ikiciligi|İnsan nefsini, bedene bağlı ama maddi olmayan bir ışık sayar.
+duns-scotus-f>it>analoji|Ortak ve tek anlamlı bir kavram olmadan benzetmenin de işlemeyeceğini ileri sürer.
+duns-scotus-f>il>ilahi-irade|Ahlak kurallarının bir bölümünü Tanrı’nın özgür iradesine bağlar.
+descartes-f>sv>ontolojik-kanit|Var olmanın, en yetkin varlığın özünden ayrılamayacağını savunur.
+descartes-f>sv>beden-ruh-ikiciligi|Düşünen töz ile yer kaplayan tözü birbirinden ayırır.
+paley-f>sv>nizam-gaye|Saat benzetmesiyle argümanın en bilinen biçimini kurar.
+paley-f>it>hume-mucize|Mucizelere tanıklık edenlerin uğradığı sıkıntıların, tanıklıklarını güçlendirdiğini savunur.
+newman-f>it>kanitcilik|Somut konularda kesin onayın, biçimsel ispat olmadan da makul olabileceğini savunur.
+newman-f>ds>kumulatif|Birbirinden bağımsız ihtimallerin birleşerek kesinliğe götürebileceğini gösterir.
+hartshorne-f>sv>surec-teizmi|Whitehead’in düşüncesini sistemli bir Tanrı öğretisine dönüştürür.
+hartshorne-f>sv>modal-ontolojik|Argümanı modal mantıkla kuran ilk filozoflardandır.
+hartshorne-f>it>klasik-teizm|Etkilenmeyen bir Tanrı’nın sevemeyeceğini ileri sürer.
+mitchell-f>sv>mitchell-partizan|Benzetmeyi Flew’un yanlışlanabilirlik meydan okumasına cevap olarak ortaya koyar.
+mitchell-f>sv>kumulatif|Biçimsel olasılık hesabı yerine bütüncül yargıya dayanan bir biçimini savunur.
+wolterstorff-f>sv>reformcu-epistemoloji|Plantinga’yla birlikte görüşün kurucu derlemesini hazırlar.
+wolterstorff-f>it>kanitcilik|Tanrı inancının ancak delille makul olacağı ilkesinin kendisini temelsiz bulur.
+wolterstorff-f>il>vahiy-onermesel|Vahyi önerme bildirmekten çok Tanrı’nın söz edimleri olarak inceler.
+marilyn-adams-f>sv>dehsetli-kotuluk|Kavramı tanımlar ve kötülük tartışmasını tek tek kişilerin hayatına taşır.
+marilyn-adams-f>sv>evrensel-kurtulus|Tanrı’nın iyiliğinin, bütün insanların kurtulmasını gerektirdiğini savunur.
+mavrodes-f>yn>tas-paradoksu|Paradoksun çelişik bir iş tarif ettiğini, bu yüzden kudreti sınırlamadığını gösterir.
+mavrodes-f>ds>nesnel-ahlak-kaniti|Ahlaki yükümlülüğün Tanrısız bir evrende tuhaf kalacağını ileri sürer.
+evans-f>ds>tabii-teoloji|Argümanların arkasındaki doğal işaretlerin Tanrı bilgisine yol açabileceğini savunur.
+evans-f>sv>ilahi-buyruk|Ahlaki yükümlülükleri Tanrı’nın buyruklarıyla özdeşleştirir.
+audi-f>sv>inancsiz-iman|İmanın, tam bir inanç bulunmadan da rasyonel olabileceğini savunur.
+wainwright-f>ds>tecrube-kaniti|Mistik tecrübenin, duyu algısı gibi inanca delil sağlayabileceğini savunur.
+wainwright-f>il>mistik-tecrube|Mistik tecrübeleri tasnif eder ve bilgi değerlerini inceler.
+rea-f>it>gizlilik|Argümanın, Tanrı’nın sevgisini ideal insan sevgisiyle ölçtüğünü ileri sürer.
+rea-f>it>naturalizm|Natüralizmin maddi nesneler ve başka zihinler hakkında gerçekçiliği taşıyamadığını savunur.
+bergmann-f>sv>supheci-teizm|Görüşü, bilgimizin sınırlarına dair açık ilkelerle temellendirir.
+bergmann-f>it>kanitsal-kotuluk|Rowe’un, gerekçe göremeyişimizden gerekçe yokluğuna geçişini eleştirir.
+cuneo-f>it>yanilgi-kurami|Ahlaki olgulara yöneltilen itirazların bilgiyle ilgili olguları da ortadan kaldıracağını gösterir.
+cuneo-f>il>tanrisiz-gercekcilik|İkisi de ahlaki olguların doğal olgulara indirgenemeyeceğini savunur. Teizmin gerekip gerekmediği ayrı bir sorudur.
+oconnor-f>sv>imkan|Olumsal varlıkların nihai açıklamasını zorunlu bir varlıkta bulur.
+oconnor-f>yn>bosluk-problemi|Zorunlu varlığın neden Tanrı olarak anlaşılması gerektiğini tartışır.
+dennett-f>sv>bilissel-din|Dinî inancı zihnin sıradan eğilimleri ve kültürel aktarımla açıklar.
+dennett-f>sv>yeni-ateizm|Akımın kurucu kitaplarından birini yazar.
 `;
 
 // Rotalar: slug|ad|soru|adımlar (id: not ;; ile ayrılır)
@@ -1107,6 +1149,29 @@ aikin-jones|Aikin, Scott F. ve Jones, Nicholaos|An Atheistic Argument from Uglin
 kelly-2011|Kelly, Thomas|Consensus Gentium: Reflections on the “Common Consent” Argument for the Existence of God|2011|Clark & VanArragon (ed.), Evidence and Religious Belief içinde, Oxford University Press
 zagzebski-2011|Zagzebski, Linda|Epistemic Self-Trust and the Consensus Gentium Argument|2011|Clark & VanArragon (ed.), Evidence and Religious Belief içinde, Oxford University Press
 braddock-2023|Braddock, Matthew|Resuscitating the Common Consent Argument for Theism|2023|International Journal for Philosophy of Religion 93: 189–210, doi.org/10.1007/s11153-022-09856-9
+aristoteles-met|Aristoteles|Metafizik|MÖ 4. yy|Yunanca, özellikle XII. kitap, 6–10. bölümler
+aristoteles-anima|Aristoteles|Ruh Üzerine (De Anima)|MÖ 4. yy|Yunanca, III. kitap, 5. bölüm
+kindi|Kindî|el-Felsefetü’l-ûlâ (İlk Felsefe Üzerine)|9. yy|Arapça
+suhreverdi|Sühreverdî el-Maktûl|Hikmetü’l-işrâk|1186|Arapça
+scotus-ord|Duns Scotus, John|Ordinatio|yak. 1300|Latince, özellikle I. kitap, 3. ayrım
+scotus-dpp|Duns Scotus, John|De primo principio|yak. 1308|Latince
+paley-evid|Paley, William|A View of the Evidences of Christianity|1794|R. Faulder
+newman-ga|Newman, John Henry|An Essay in Aid of a Grammar of Assent|1870|Burns, Oates
+wolterstorff-dd|Wolterstorff, Nicholas|Divine Discourse|1995|Cambridge University Press
+adams-ch|Adams, Marilyn McCord|Christ and Horrors: The Coherence of Christology|2006|Cambridge University Press
+mavrodes-1963|Mavrodes, George I.|Some Puzzles Concerning Omnipotence|1963|The Philosophical Review 72: 221–223
+mavrodes-1970|Mavrodes, George I.|Belief in God: A Study in the Epistemology of Religion|1970|Random House
+evans-ns|Evans, C. Stephen|Natural Signs and Knowledge of God|2010|Oxford University Press
+evans-gmo|Evans, C. Stephen|God and Moral Obligation|2013|Oxford University Press
+audi-rrc|Audi, Robert|Rationality and Religious Commitment|2011|Oxford University Press
+wainwright-m|Wainwright, William J.|Mysticism: A Study of Its Nature, Cognitive Value and Moral Implications|1981|University of Wisconsin Press
+wainwright-rh|Wainwright, William J.|Reason and the Heart: A Prolegomenon to a Critique of Passional Reason|1995|Cornell University Press
+rea-hg|Rea, Michael C.|The Hiddenness of God|2018|Oxford University Press
+rea-wwd|Rea, Michael C.|World Without Design: The Ontological Consequences of Naturalism|2002|Oxford University Press
+bergmann-jwa|Bergmann, Michael|Justification without Awareness|2006|Oxford University Press
+cuneo-nw|Cuneo, Terence|The Normative Web: An Argument for Moral Realism|2007|Oxford University Press
+cuneo-rf|Cuneo, Terence|Ritualized Faith: Essays on the Philosophy of Liturgy|2016|Oxford University Press
+oconnor-tue|O’Connor, Timothy|Theism and Ultimate Explanation: The Necessary Shape of Contingency|2008|Blackwell
 `;
 
 // Yazar, başlık ve yılı 20 Aralık 2026’da çevrimiçi bir bibliyografya ya da katalogla karşılaştırılmış kaynaklar
